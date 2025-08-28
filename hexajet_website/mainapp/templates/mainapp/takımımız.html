@@ -1,0 +1,162 @@
+{% extends 'mainapp/base.html' %}
+{% load static %}
+{% block title %}Takımımız - İTÜ Hexajet{% endblock %}
+{% block content %}
+
+
+
+    <div class="bg-dark">
+        <div class="container">
+            <div class="card bg-dark text-white">
+                <img src="{% static 'mainapp/site_image/ekip_foto.jpg' %}" class="card-img" alt="">
+                <div class="card-img-overlay d-flex justify-content-center align-items-center"
+                    style="background-color: rgba(0, 0, 0, 0.699)">
+                    <div>
+                        <h5 class="card-title text-center">Ekibimiz</h5>
+                        <p class="card-text">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis exercitationem soluta
+                            asperiores corporis
+                            corrupti, porro, velit modi possimus illum beatae, culpa similique fugiat voluptas iure?
+                            Facilis placeat eligendi fugit sint?
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-dark py-5">
+        <h1 class="text-white-50 text-center mb-5">Ekibimizin Alt Takımları</h1>
+        <div class="container">
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+                <div class="col d-flex">
+                    <div class="card h-100">
+                        <img src="{% static 'mainapp/site_image/takım.jpg' %}" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Mekanik Ekibi</h5>
+                            <p class="card-text">Mekanik ekibi, jet motorlu İHA’nın yapısal
+                                tasarımı, üretimi ve entegrasyonundan sorumludur.
+                                Gövde, iniş takımı ve kontrol yüzeyleri, CAD
+                                ortamında aerodinamik ve yapısal analizler
+                                doğrultusunda modeller. Seçilen malzemelerle
+                                parçaların üretiminde imalat ekibi ile beraber
+                                çalışır ve jet motoru ile diğer sistemlerin mekanik
+                                entegrasyonu sağlar. Uçuş öncesi yapısal kontroller
+                                ve yer testleri ile mekanik uygunluğun doğrulanması
+                                bu ekibin sorumluluğundadır. Ekip, tüm süreçlerde
+                                disiplinler arası iş birliğiyle güvenli ve işlevsel bir
+                                sistem bütünlüğünü hedeflemektedir.</p>
+                            <a class="btn btn-dark" href="{% url 'mekanik' %}" role="button">Ekibi Gör</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100">
+                        <img src="{% static 'mainapp/site_image/takım.jpg' %}" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Malzeme ve İmalat Ekibi</h5>
+                            <p class="card-text">Malzeme ve imalat ekibi, hava aracının yapısal
+                                dayanımı, hafifliği ve yüksek sıcaklığa karşı direncini
+                                sağlamak amacıyla görev yapmaktadır. Ekip,
+                                karbon fiber gibi kompozit malzemelerin seçimi,
+                                motor çevresi için ısı yalıtımı, parça üretimi (CNC,
+                                kalıplama) ve genel montaj süreçlerinden
+                                sorumludur. Tasarımın performans, güvenlik ve
+                                üretilebilirlik kriterlerine uygun şekilde hayata
+                                geçirilmesi ekibin sorumluluklarındandır.</p>
+                            <a class="btn btn-dark" href="{% url 'malzeme_imalat' %}" role="button">Ekibi Gör</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100">
+                        <img src="{% static 'mainapp/site_image/takım.jpg' %}" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Yazılım Ekibi</h5>
+                            <p class="card-text">Yazılım Ekibi, jet motorlu İHA’nın görev kontrol
+                                yazılımlarını geliştirmenin yanı sıra, görüntü işleme
+                                algoritmalarıyla hedef tespiti ve takibi gibi
+                                görevleri gerçekleştirmeyi amaçlamaktadır. Ekip,
+                                uçuş verilerinin işlenmesi, otonom karar alma
+                                sistemleri ve yer kontrol arayüzlerinin
+                                geliştirilmesinden sorumludur. Geliştirilen yazılımlar,
+                                İHA’nın çevresel algılamasını ve görev etkinliğini
+                                artıracak şekilde tasarlanmaktadır.</p>
+                            <a class="btn btn-dark" href="{% url 'yazılım' %}" role="button">Ekibi Gör</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100">
+                        <img src="{% static 'mainapp/site_image/takım.jpg' %}" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Aviyonik Ekibi</h5>
+                            <p class="card-text">Aviyonik ekibi, İHA’nın uçuş performansının ve
+                                güvenliğinin merkezinde yer alan kritik bir birimdir.
+                                Uçak üzerindeki elektronik sistemlerin tasarımı,
+                                geliştirilmesi ve entegrasyonundan sorumlu olan bu
+                                ekip, sensörler, iletişim cihazları ve kontrol sistemleri
+                                gibi temel bileşenlerin doğru ve etkin çalışmasını
+                                sağlar. Aviyonik ekibi, İHA’nın otonom uçuş
+                                yeteneklerinin geliştirilmesinde yazılım ekibi ile
+                                birlikte görev alır. Ekip, aynı zamanda arıza tespiti
+                                ve bakım süreçlerinde aktif rol alarak İHA’nın
+                                güvenilirliğini artırır ve uçuş güvenliğini en üst seviyede tutar.</p>
+                            <a class="btn btn-dark" href="{% url 'aviyonik' %}" role="button">Ekibi Gör</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100">
+                        <img src="{% static 'mainapp/site_image/takım.jpg' %}" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Uçuş Bilimleri Ekibi</h5>
+                            <p class="card-text">Uçuş bilimleri ekibi, jet motorlu İHA’nın uçuş
+                                performansını ve aerodinamik davranışlarını analiz
+                                etmekle sorumludur. Ekip; kalkış, seyir, manevra ve
+                                iniş gibi tüm uçuş fazlarını simülasyonlar ve
+                                hesaplamalı yöntemlerle değerlendirir. Uçuş
+                                denklemleri, stabilite analizleri ve performans
+                                verileri doğrultusunda sistemin güvenli ve dengeli
+                                çalışması hedefler. Ayrıca diğer ekiplerle entegre
+                                çalışarak tasarımın uçuşa uygunluğunu doğrular.</p>
+                            <a class="btn btn-dark" href="{% url 'uçuşbilimleri' %}" role="button">Ekibi Gör</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col d-flex">
+                    <div class="card h-100">
+                        <img src="{% static 'mainapp/site_image/takım.jpg' %}" class="card-img-top" alt="">
+                        <div class="card-body">
+                            <h5 class="card-title">Organizasyon Ekibi</h5>
+                            <p class="card-text">Organizasyon ekibi, takımın kurumsal kimliğini
+                                güçlendiren, sürdürülebilirliğini sağlayan ve dış
+                                ilişkilerini yöneten ekiptir. Sponsorluk süreçlerini
+                                yürüterek maddi destek sağlar, tanıtım materyalleri
+                                ve sosyal medya içerikleriyle takımın görünürlüğünü
+                                artırır. Etkinlik organizasyonu, bütçe planlaması ve
+                                çalışma takvimlerinin oluşturulması gibi görevlerle
+                                takım içi koordinasyonu sağlar. Teknik ekibin
+                                başarısını destekleyecek sağlam bir altyapı
+                                oluşturarak HexaJet’in her alanda gelişimine katkı
+                                sunmayı hedefler.</p>
+                            <a class="btn btn-dark" href="{% url 'organizasyon' %}" role="button">Ekibi Gör</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+{% endblock %}
+
+
+
+
+
+
+
+
+
+    

@@ -1,0 +1,96 @@
+{% extends 'mainapp/base.html' %}
+{% load static %}
+{% block title %}Yazılım Takımı - İTÜ Hexajet{% endblock %}
+{% block content %}
+
+
+
+    <div class="container py-5 bg-dark">
+        <h1 class="my-5 text-center text-white">YAZILIM ALT EKİBİ</h1>
+        <button class="btn btn-dark d-block mx-auto">Alt Ekip Lideri</button>
+
+        <div class="d-flex justify-content-center">
+
+            <div class="card my-3" style="width: 18rem;">
+                <img src="{% static 'mainapp/site_image/insan.jpg' %}" class="card-img-top" alt="">
+                <div class="card-body">
+                    <h5 class="card-title text-center">Enes Peker</h5>
+                    <p class="card-text text-center m-0">Siber Güvenlik Mühendisliği</p>
+                    <p class="card-text text-center m-0">1.Sınıf Lisans Öğrencisi</p>
+                </div>
+            </div>
+
+
+
+
+        </div>
+        <button class="btn btn-dark d-block mx-auto">Üyeler</button>
+        <div class="row row-cols-1 row-cols-md-3 g-4 my-2">
+            <div class="col">
+                <div class="card h-100">
+                    <img src="{% static 'mainapp/site_image/insan.jpg' %}" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">İlker Alp Güzdemir</h5>
+                        <p class="card-text text-center m-0">Bilgisayar Mühendisliği</p>
+                        <p class="card-text text-center m-0">1.Sınıf Lisans Öğrencisi</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100">
+                    <img src="{% static 'mainapp/site_image/insan.jpg' %}" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Üye 2</h5>
+                        <p class="card-text text-center">Kısa bilgi.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col">
+                <div class="card h-100">
+                    <img src="{% static 'mainapp/site_image/insan.jpg' %}" class="card-img-top" alt="">
+                    <div class="card-body">
+                        <h5 class="card-title text-center">Üye 3</h5>
+                        <p class="card-text text-center">Kısa bilgi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    </div>
+
+
+
+
+
+{% endblock %}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
