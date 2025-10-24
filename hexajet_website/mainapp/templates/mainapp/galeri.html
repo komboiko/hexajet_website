@@ -1,0 +1,31 @@
+{% extends 'mainapp/base.html' %}
+{% load static %}
+{% block title %}Galeri - İTÜ Hexajet{% endblock %}
+{% block content %}
+
+
+
+ <h1 class="text-center my-4 text-white">GALERİ</h1> 
+ <p class="text-center text-white ">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nemo, voluptates sequi ex eum optio dignissimos enim nesciunt assumenda voluptatem accusamus expedita quod quisquam dolor quidem facere illum ut! Maxime, ea.</p>
+
+  <div class="container my-4">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3">
+    <div class="col">
+      <img src="{% static 'mainapp/site_image/insan.jpg' %}" class="img-fluid rounded" alt="Görsel 1">
+    </div>
+    <div class="col">
+      <img src="{% static 'mainapp/site_image/insan.jpg' %}" class="img-fluid rounded" alt="Görsel 2">
+    </div>
+    <div class="col">
+      <img src="{% static 'mainapp/site_image/insan.jpg' %}" class="img-fluid rounded" alt="Görsel 3">
+    </div>
+    <div class="col">
+      <img src="{% static 'mainapp/site_image/insan.jpg' %}" class="img-fluid rounded" alt="Görsel 4">
+    </div>
+    <!-- Daha fazla görsel eklemek için aynı yapıyı tekrarlayabilirsin -->
+  </div>
+</div>
+
+
+
+{% endblock %}

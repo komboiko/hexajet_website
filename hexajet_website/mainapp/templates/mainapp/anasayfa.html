@@ -1,0 +1,104 @@
+{% extends 'mainapp/base.html' %}
+{% load static %}
+{% block title %}Ana Sayfa - İTÜ Hexajet{% endblock %}
+{% block content %}
+
+
+ 
+
+
+
+
+  <!-- Hero Section -->
+<div class="position-relative">
+  <img src="{% static 'mainapp/site_image/ekip_foto.jpg' %}" class="img-fluid w-100" style="height: 100vh; object-fit: cover;" alt="Hero Image">
+  <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+    <div class="hero-text text-center text-white">
+       <h1 class="display-3 fw-bold">İTÜ Hexajet Takımı</h1>
+       <p class="lead">Havacılığın geleceğini inşa ediyoruz 🚀</p>
+    </div>
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfZdQLyGE4axkDbgBqKWEi3cypxjED8W9Go8WADYTo64yXDqA/viewform?usp=header" 
+       target="_blank" 
+       class="btn btn-light btn-lg mt-3 custom-btn">
+       Hemen Başvur 
+    </a> 
+  </div>
+</div>
+
+<!-- Hakkımızda Section -->
+<div class="container mt-5">
+  <h2 class="text-center mb-4 text-white">Hakkımızda</h2>
+  <p class="text-center mx-auto text-white" style="max-width: 800px;">
+    Hexa, 6 demek; hexagon, bal peteğini;
+    bal peteği, arıyı; arı, İTÜ’yü temsil ederken
+    Jet ise projemizin özünü, diğerlerinden
+    farkımızı, hızı ve gücü temsil ediyor.
+  </p>
+
+  <div class="row mt-5">
+    <div class="col-md-6">
+      <h4 class="text-white">Vizyonumuz</h4>
+      <p class="text-white">
+        Türkiye'nin havacılık ve savunma sanayi
+        ekosistemine, jet motorlu İHA teknolojileri alanında
+        yetkin mühendisler yetiştirerek ve geliştirilen
+        platformlarla değer katarak sürdürülebilir bir katkı
+        sağlamaktır
+      </p>
+    </div>
+    <div class="col-md-6">
+      <h4 class="text-white">Misyonumuz</h4>
+      <p class="text-white">
+        İTÜ öğrencilerini bir araya getirerek, ileri
+        mühendislik ve takım çalışması becerilerini
+        geliştirecekleri bir platform sunmak; bu platformda
+        edinilen bilgi birikimiyle jet motorlu İHA prototipleri
+        tasarlamak, üretmek ve test etmektir.
+      </p>
+    </div>
+  </div>
+</div>
+
+<style>
+.custom-btn {
+  /* Set default background as a "flat" gradient for smooth transition */
+  background: linear-gradient(45deg, #4A90E2, #4A90E2) !important; 
+  color: white !important;
+  border-radius: 8px;
+  transition: background 0.5s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.custom-btn:hover {
+  background: linear-gradient(45deg, #8e2de2, #f27121) !important; /* Warm gradient */
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+</style>
+
+
+
+<style>
+.hero-text {
+  background-color: rgba(0, 0, 0, 0.3);
+  display: inline-block;
+  padding: 15px 25px;
+  border-radius: 10px;
+}
+
+.hero-text h1, 
+.hero-text p {
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.7);
+}
+</style>
+
+{% endblock %}
+
+
+
+
+
+
+
+
+  
+         
